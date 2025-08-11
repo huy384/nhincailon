@@ -1,0 +1,43 @@
+-- === MÀN HÌNH ĐEN + CHỮ IM LẶNG NÀO CÔ BÉ 🤫===
+local screenGui = Instance.new("ScreenGui")
+screenGui.Name = "IntroScreen"
+screenGui.Parent = LocalPlayer:WaitForChild("PlayerGui")
+screenGui.IgnoreGuiInset = true
+screenGui.ResetOnSpawn = false
+
+local blackFrame = Instance.new("Frame")
+blackFrame.Name = "BlackCover"
+blackFrame.BackgroundColor3 = Color3.new(0,0,0)
+blackFrame.Size = UDim2.new(1,0,1,0)
+blackFrame.Position = UDim2.new(0,0,0,0)
+blackFrame.Parent = screenGui
+
+local textLabel = Instance.new("TextLabel")
+textLabel.Size = UDim2.new(1,0,1,0)
+textLabel.BackgroundTransparency = 1
+textLabel.TextColor3 = Color3.new(1,1,1)
+textLabel.Font = Enum.Font.SourceSansBold
+textLabel.TextScaled = true
+textLabel.TextWrapped = true
+textLabel.Text = ""
+textLabel.Parent = blackFrame
+textLabel.TextYAlignment = Enum.TextYAlignment.Center
+textLabel.TextXAlignment = Enum.TextXAlignment.Center
+
+local message = "Muon bucu không 🥵"
+for i = 1, #message do
+    textLabel.Text = string.sub(message, 1, i)
+    task.wait(0.08) -- tốc độ gõ chữ
+end
+
+task.wait(1.2)
+local tw = TweenService:Create(blackFrame, TweenInfo.new(0.9, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {BackgroundTransparency = 1})
+tw:Play()
+tw.Completed:Wait()
+screenGui:Destroy()
+main ("tất cả script⭐")
+loadstring(game:HttpGet("https://raw.githubusercontent.com/huynhthingocmai/Sikibidi/refs/heads/main/Duyhub"))()
+hack riêng vnp ⭐
+loadstring(game:HttpGet('https://raw.githubusercontent.com/duysira5/Update/refs/heads/main/obfuscated_script-1754738100963.lua.txt'))()
+auto fram của anh tủn eo 
+loadstring(game:HttpGet("https://raw.githubusercontent.com/duysira5/AUTOFARMVNP/refs/heads/main/AUTOFARMVNP"))()
